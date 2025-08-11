@@ -1,0 +1,44 @@
+body {
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+.dark-mode {
+    background-color: #121212;
+    color: white;
+}
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('../uploads/hero.jpg') center/cover;
+    height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+.vendor-card img {
+    height: 200px;
+    object-fit: cover;
+}
+.star {
+    color: gold;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+.card img {
+    border-radius: 5px;
+}
+
+.navbar {
+    background-color: #343a40;
+}
+
+.navbar a {
+    color: white;
+}

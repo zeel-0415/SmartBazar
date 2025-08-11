@@ -1,0 +1,38 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# PHP dependencies
+vendor/
+composer.phar
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Log files
+*.log
+logs/
+
+# Cache files
+.cache/
+temp/
+tmp/
+
+# Database files
+*.sqlite
+*.db
+
+# Node modules (if any)
+node_modules/
+
+# Build files
+dist/
+build/
