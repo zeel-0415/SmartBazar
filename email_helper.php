@@ -14,15 +14,15 @@ function sendEmail($to, $toName, $subject, $body, $altBody = '') {
         $mail->isSMTP();
         $mail->Host = 'smtp.gmail.com';
         $mail->SMTPAuth = true;
-        $mail->Username = 'pathanakil0415@gmail.com'; // Your Gmail address
-        $mail->Password = 'dldy yaiz okma mlye'; // Replace with your Gmail App Password
+        $mail->Username = 'ndlb@gmail.com'; // Your Gmail address
+        $mail->Password = 'YOUR APP PASS'; // Replace with your Gmail App Password
         $mail->SMTPSecure = PHPMailer::ENCRYPTION_STARTTLS;
         $mail->Port = 587;
 
         // Sender and recipients
-        $mail->setFrom('pathanakil0415@gmail.com', 'Smart Bazar Admin');
+        $mail->setFrom('vwv wx@gmail.com', 'Smart Bazar Admin');
         $mail->addAddress($to, $toName);
-        $mail->addBCC('pathanakil0415@gmail.com'); // Admin notification
+        $mail->addBCC('bjsji`1@gmail.com'); // Admin notification
 
         // Content
         $mail->isHTML(true);
