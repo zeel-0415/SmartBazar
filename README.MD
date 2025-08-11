@@ -1,4 +1,4 @@
-# SmartBazar - Online Canteen Management System
+# SmartBazar 
 
 A comprehensive web-based canteen management system built with PHP and MySQL.
 
@@ -82,6 +82,6 @@ SmartBazar/
 
 This project is licensed under the MIT License - see the LICENSE file for details.
 
-## Support
 
-For support, email zeelprajapati2003@gmail.com
+ 
+ 
